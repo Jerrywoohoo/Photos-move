@@ -1,0 +1,23 @@
+# Personal local scripts (keeps active migration safe and private)
+migrate_to_gdrive.sh
+download_*.sh
+
+# OS & external drive junk
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.tmp.driveupload/
+Thumbs.db
+desktop.ini
+
+# Credentials & rclone configs (NEVER commit)
+rclone.conf
+*.conf
+.env
+
+# Downloaded photo/file staging folders
+other files/
+CameraRoll_Pre2021/
+19[0-9][0-9]/
+20[0-9][0-9]/
